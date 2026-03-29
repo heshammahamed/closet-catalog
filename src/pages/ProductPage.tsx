@@ -16,6 +16,8 @@ const ProductPage = () => {
     if (!product) return;
 
     const jsonLd = {
+      "@context": "https://schema.org",
+      "@type": "Product",
       store_id: STORE_ID,
       domain: window.location.hostname,
       product_url: window.location.href,
@@ -38,10 +40,26 @@ const ProductPage = () => {
     script.id = "product-jsonld";
     script.textContent = JSON.stringify(jsonLd);
     document.head.appendChild(script);
+    
+    const loaderScript = document.createElement("script");
+    loaderScript.type = "module";
+    loaderScript.src = "http://localhost:4000/loader/loader.js";
+    loaderScript.id = "loader-script";
+
+    loaderScript.setAttribute("data-store-id", "cmn8kkt5n0002wbocjs1rgwd4");
+    loaderScript.setAttribute("data-public-key", "pk_live_96a14d3ac67362bceae1d26976538b05");
+    loaderScript.setAttribute("data-theme", "auto");
+    loaderScript.setAttribute("data-hub-url", "http://localhost:3000");
+    loaderScript.setAttribute("data-placement", "pdp");
+
+    document.head.appendChild(loaderScript);
 
     return () => {
       const el = document.getElementById("product-jsonld");
+      const load = document.getElementById("loader-script");
       if (el) el.remove();
+      if (load) load.remove();
+
     };
   }, [product]);
 
