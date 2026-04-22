@@ -42,7 +42,7 @@ const ProductPage = () => {
     document.head.appendChild(script);
     
     const loaderScript = document.createElement("script");
-    loaderScript.src = "http://localhost:4000/widget.js";
+    loaderScript.src = "http://localhost:3000/widget.js";
     loaderScript.id = "loader-script";
 
     loaderScript.setAttribute("data-store-id", "ccmo3389mw0006wbgmvd5tvay7");
