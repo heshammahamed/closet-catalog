@@ -42,12 +42,11 @@ const ProductPage = () => {
     document.head.appendChild(script);
     
     const loaderScript = document.createElement("script");
-    loaderScript.type = "module";
-    loaderScript.src = "http://localhost:4000/loader/loader.js";
+    loaderScript.src = "http://localhost:4000/widget.js";
     loaderScript.id = "loader-script";
 
-    loaderScript.setAttribute("data-store-id", "cmn8kkt5n0002wbocjs1rgwd4");
-    loaderScript.setAttribute("data-public-key", "pk_live_96a14d3ac67362bceae1d26976538b05");
+    loaderScript.setAttribute("data-store-id", "ccmo3389mw0006wbgmvd5tvay7");
+    loaderScript.setAttribute("data-public-key", "pk_live_0c117a6b4c904e265585c7a9d5499750");
     loaderScript.setAttribute("data-theme", "auto");
     loaderScript.setAttribute("data-hub-url", "http://localhost:3000");
     loaderScript.setAttribute("data-placement", "pdp");

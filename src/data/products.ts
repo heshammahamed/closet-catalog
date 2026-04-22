@@ -17,7 +17,6 @@ export const categories = [
   { slug: "shirts", label: "Shirts", description: "Casual & formal shirts", image: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&h=800&fit=crop" },
   { slug: "pants", label: "Pants", description: "Jeans, chinos & trousers", image: "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&h=800&fit=crop" },
   { slug: "jackets", label: "Jackets", description: "Outerwear for every season", image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=800&fit=crop" },
-  { slug: "dresses", label: "Dresses", description: "Elegant & everyday dresses", image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&h=800&fit=crop" },
   { slug: "accessories", label: "Accessories", description: "Bags, belts & more", image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=800&fit=crop" },
   { slug: "shoes", label: "Shoes", description: "Sneakers, boots & sandals", image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=800&fit=crop" },
 ];
@@ -38,8 +37,7 @@ export const products: Product[] = [
   { id: "jacket-002", title: "Leather Biker Jacket", brand: "AllSaints", price: 450, currency: "USD", category: "jackets", colors: ["Black", "Brown"], available_sizes: ["XS", "S", "M", "L", "XL"], material_text: "100% Lamb Leather, Polyester Lining", description_text: "Iconic biker jacket in butter-soft lamb leather. Features an asymmetric zip closure, snap lapels, and zippered pockets.", size_chart_raw: "XS: Chest 34\", S: Chest 36\", M: Chest 38\", L: Chest 40\", XL: Chest 42\"", images: ["https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=800&fit=crop"] },
 
   // Dresses
-  { id: "dress-001", title: "Silk Midi Wrap Dress", brand: "Reformation", price: 278, currency: "USD", category: "dresses", colors: ["Emerald", "Burgundy", "Black"], available_sizes: ["XS", "S", "M", "L", "XL"], material_text: "100% Mulberry Silk", description_text: "A flattering midi wrap dress in luxurious mulberry silk. Features a V-neckline, flutter sleeves, and a self-tie waist belt.", size_chart_raw: "XS: Bust 32\", S: Bust 34\", M: Bust 36\", L: Bust 38\", XL: Bust 40\"", images: ["https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&h=800&fit=crop"] },
-  { id: "dress-002", title: "Cotton Shirt Dress", brand: "& Other Stories", price: 129, currency: "USD", category: "dresses", colors: ["White", "Stripe"], available_sizes: ["34", "36", "38", "40", "42"], material_text: "100% Organic Cotton", description_text: "A versatile shirt dress in crisp organic cotton. Features a collared neckline, button-front closure, detachable belt, and side pockets.", size_chart_raw: "34: Bust 32\", 36: Bust 34\", 38: Bust 36\", 40: Bust 38\", 42: Bust 40\"", images: ["https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&h=800&fit=crop"] },
+
 
   // Accessories
   { id: "acc-001", title: "Leather Tote Bag", brand: "Mansur Gavriel", price: 695, currency: "USD", category: "accessories", colors: ["Black", "Tan", "Blush"], available_sizes: ["One Size"], material_text: "100% Italian Vegetable-Tanned Leather", description_text: "Structured tote bag crafted from vegetable-tanned Italian leather. Features an open top, interior zip pocket, and suede lining.", size_chart_raw: "One Size: W 14\" x H 12\" x D 6\"", images: ["https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=800&fit=crop"] },
