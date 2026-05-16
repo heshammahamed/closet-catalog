@@ -45,8 +45,8 @@ const ProductPage = () => {
     loaderScript.src = "http://localhost:3000/widget.js";
     loaderScript.id = "loader-script";
 
-    loaderScript.setAttribute("data-store-id", "ccmo3389mw0006wbgmvd5tvay7");
-    loaderScript.setAttribute("data-public-key", "pk_live_0c117a6b4c904e265585c7a9d5499750");
+    loaderScript.setAttribute("data-store-id", "cmo9v4aey0007uj1w9dtvgj67");
+    loaderScript.setAttribute("data-public-key", "pk_live_5ffe9ac9152ea36a2eae100a3298dd9f");
     loaderScript.setAttribute("data-theme", "auto");
     loaderScript.setAttribute("data-hub-url", "http://localhost:3000");
     loaderScript.setAttribute("data-placement", "pdp");
