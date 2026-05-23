@@ -45,8 +45,8 @@ const ProductPage = () => {
     loaderScript.src = "http://localhost:3000/widget.js";
     loaderScript.id = "loader-script";
 
-    loaderScript.setAttribute("data-store-id", "cmo9v4aey0007uj1w9dtvgj67");
-    loaderScript.setAttribute("data-public-key", "pk_live_5ffe9ac9152ea36a2eae100a3298dd9f");
+    loaderScript.setAttribute("data-store-id", "cmp8dgwtj0002zsucht8whfjz");
+    loaderScript.setAttribute("data-public-key", "pk_live_119285e6bb7e9fd60b3fde501a05a33c");
     loaderScript.setAttribute("data-theme", "auto");
     loaderScript.setAttribute("data-hub-url", "http://localhost:3000");
     loaderScript.setAttribute("data-placement", "pdp");
@@ -78,22 +78,20 @@ const ProductPage = () => {
         </Link>
 
         <div className="grid md:grid-cols-2 gap-12">
-          {/* Images */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 0.5 }}
-            className="space-y-4"
-          >
-            {product.images.map((img, i) => (
-              <div key={i} className="aspect-[3/4] rounded-sm overflow-hidden bg-secondary">
-                <img src={img} alt={`${product.title} ${i + 1}`} className="w-full h-full object-cover" />
-              </div>
-            ))}
-          </motion.div>
-
-          {/* Details */}
-          <motion.div
+          <div className="space-y-6">
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.5 }}
+              className="space-y-4 max-h-[60vh]"
+            >
+              {product.images.map((img, i) => (
+                <div key={i} className="aspect-[3/4] rounded-xl overflow-hidden bg-secondary max-h-[60vh]">
+                  <img src={img} alt={`${product.title} ${i + 1}`} className="w-full h-full object-contain rounded-xl" />
+                </div>
+              ))}
+            </motion.div>
+            <motion.div
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5, delay: 0.1 }}
@@ -139,7 +137,11 @@ const ProductPage = () => {
 
             <Button size="lg" className="w-full mt-4">Add to Bag</Button>
           </motion.div>
+          </div>
+
+          <div id="zmall-widget-root"></div>  {/* ← now below images with gap */}
         </div>
+
       </div>
     </div>
   );
